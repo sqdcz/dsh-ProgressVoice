@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "进度朗读",
+    "description": "用 Windows 离线语音播报会话进度、完成状态和需要确认的提示。在聊天框输入 /progress-voice 查看开关、试听、音色、语速和音量。"
+  }
+}

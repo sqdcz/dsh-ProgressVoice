@@ -1,0 +1,4 @@
+- insert:
+    - id: progress-voice
+      name: '@local/dsh-progress-voice'
+      config: {}

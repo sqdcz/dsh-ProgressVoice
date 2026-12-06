@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-progress-voice",
+  "version": "1.2.0",
+  "type": "module",
+  "description": "Offline Windows and neural task narration for DeepSeek Harness.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/sqdcz/dsh-ProgressVoice.git" },
+  "bugs": { "url": "https://github.com/sqdcz/dsh-ProgressVoice/issues" },
+  "keywords": ["deepseek-harness", "dsh", "tts", "piper", "windows"],
+  "scripts": { "test": "node --test" },
+  "dependencies": { "@deepseek-ai/schemastery": "~3.19.0" },
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "speech.js", "speak.ps1", "neural.py", "install-neural.ps1", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings", "@deepseek-ai/dsh-client-ui-session"]
+    }
+  }
+}

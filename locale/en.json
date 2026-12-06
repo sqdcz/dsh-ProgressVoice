@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Progress voice",
+    "description": "Reads out task updates, completion notices, and requests for input through offline Windows speech. Enter /progress-voice in chat to manage playback, preview voices, and adjust speed and volume."
+  }
+}

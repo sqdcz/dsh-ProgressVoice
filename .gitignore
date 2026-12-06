@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+*.tgz
+*.onnx
+*.onnx.json
+*.tar.bz2
+*.download
+runtime.json
+.env
+.env.*
