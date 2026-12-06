@@ -5,7 +5,7 @@ import sys
 import wave
 import winsound
 
-from piper import PiperVoice, SynthesisConfig
+from piper_tts import PiperVoice, SynthesisConfig
 
 
 def main():
