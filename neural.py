@@ -15,7 +15,8 @@ def main():
     audio = io.BytesIO()
     with wave.open(audio, 'wb') as output:
         voice.synthesize_wav(request['text'], output, syn_config=config)
-    winsound.PlaySound(audio.getvalue(), winsound.SND_MEMORY | winsound.SND_SYNC)
+    # PlaySound is synchronous by default, including on Python 3.10–3.13.
+    winsound.PlaySound(audio.getvalue(), winsound.SND_MEMORY)
 
 
 if __name__ == '__main__':
