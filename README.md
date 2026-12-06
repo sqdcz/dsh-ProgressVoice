@@ -23,7 +23,7 @@ DeepSeek Harness 的 Windows 离线语音插件。在 AI 调用工具时读出�
 .\install-neural.ps1 -Python python.exe
 ```
 
-安装器从 sherpa-onnx 的官方发布页下载约 67 MB 的模型，并将模型、Python 依赖和运行配置写入 `%LOCALAPPDATA%\DSHProgressVoice`。安装完成后，在设置选 **华妍**，或在任意聊天发送 `/progress-voice preview huayan`。安装需要联网，运行时语音文本由本机处理。Git 仓库与插件包均不附带模型。模型和运行时各自遵循上游许可。 [Piper](https://github.com/OHF-Voice/piper1-gpl) · [模型发布](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models)
+安装器下载约 63 MB 的 Piper 模型，校验 SHA-256，并将模型、Python 依赖和运行配置写入 `%LOCALAPPDATA%\DSHProgressVoice`。默认使用 Hugging Face，连不上时可给命令加 `-UseMirror`。安装完成后，在设置选 **华妍**，或在任意聊天发送 `/progress-voice preview huayan`。安装需要联网，运行时语音文本由本机处理。Git 仓库与插件包均不附带模型。模型和运行时各自遵循上游许可。 [Piper](https://github.com/OHF-Voice/piper1-gpl) · [华妍模型](https://huggingface.co/rhasspy/piper-voices/tree/main/zh/zh_CN/huayan/medium)
 
 ## English
 
